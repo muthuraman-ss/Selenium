@@ -11,9 +11,16 @@ public class Git_Test {
 	@Test
 	public void GithubTest() {
 		System.out.println("test GITHUB");
+		System.out.println("test main");
+		System.out.println("test main");
+		
+		System.out.println("test main");
+		System.out.println("test main");
 	}
 	@Test
 	public void versionTest() {
 		System.out.println("versionTest");
+		System.out.println("test main");
+		System.out.println("test main");
 	}
 }
